@@ -32,6 +32,16 @@ FOYU builds agentic commerce in which the agent works for the person who signed 
 - **Call the API:** [foyu.ai/docs/api](https://foyu.ai/docs/api).
 - **Use Claude Code:** [foyu-claude-plugin](https://github.com/FOYUAgenticCommerceStack/foyu-claude-plugin) adds the developers MCP server, a builder agent and four skills.
 
+### Public repositories (Apache 2.0)
+
+| Repository | What it is |
+|---|---|
+| [foyu-openapi](https://github.com/FOYUAgenticCommerceStack/foyu-openapi) | The FOYU API in OpenAPI 3.1, refreshed daily |
+| [foyu-typescript](https://github.com/FOYUAgenticCommerceStack/foyu-typescript) · [foyu-python](https://github.com/FOYUAgenticCommerceStack/foyu-python) | API clients for TypeScript and Python |
+| [foyu-schemas](https://github.com/FOYUAgenticCommerceStack/foyu-schemas) | Data contracts: mandates, offers, manifests and the canonical commerce model |
+| [foyu-agent-spec](https://github.com/FOYUAgenticCommerceStack/foyu-agent-spec) | The rules for FOYU agents and a verifier for their signed run records |
+| [foyu-examples](https://github.com/FOYUAgenticCommerceStack/foyu-examples) | MCP setup and code samples |
+
 ## Our principles
 
 - **Code decides, not a model.** A model may rank and explain; it never approves an order and never moves money.
