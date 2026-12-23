@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://foyu.ai"><img src="assets/org-banner.png" alt="FOYU: Agentic Commerce Stack Powering the Agentic Economy" width="100%"></a>
+  <a href="https://foyu.ai"><img src="assets/org-banner.png" alt="FOYU: the agentic commerce stack powering the agentic economy. Bridge, Trust, Magister, Pay and Foundry" width="100%"></a>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ FOYU builds agentic commerce in which the agent works for the person who signed 
 | <img src="assets/foyu-pay.svg" height="36" alt=""> | **FOYU Pay** | The fintech kernel. Instructs a licensed payments partner and keeps a double-entry ledger; never holds funds |
 | <img src="assets/foyu-bridge.svg" height="36" alt=""> | **FOYU Bridge** | FOYU's reach into every assistant: one canonical commerce model, one adapter per agent protocol (MCP, A2A, UCP, ACP, AP2) |
 | <img src="assets/foyu-trust.svg" height="36" alt=""> | **FOYU Trust** | The FOYU Agent Spec and the engine that runs FOYU agents. The model does the work; the guard decides |
-| | **FOYU Foundry** | Finds work the agents cannot do yet, and designs, builds and tests a new agent. A person says yes at three gates. Built, not switched on |
+| <img src="assets/foyu-foundry.svg" height="36" alt=""> | **FOYU Foundry** | Finds work the agents cannot do yet, and designs, builds and tests a new agent. A person says yes at three gates. Built, not switched on |
 
 ## Build on FOYU
 
