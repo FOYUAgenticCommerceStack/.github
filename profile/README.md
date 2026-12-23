@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://foyu.ai"><img src="assets/org-banner.png" alt="FOYU: Agentic Commerce Stack Powering the Agentic Economy" width="100%"></a>
+  <a href="https://foyu.ai"><img src="assets/org-banner.png" alt="FOYU Agentic Commerce Stack. Bridge connects other assistants. Trust runs and limits every agent. Magister allows, asks or denies every order. Pay instructs the licensed partner. Foundry finds gaps and builds new agents." width="100%"></a>
 </p>
 
 <p align="center">
