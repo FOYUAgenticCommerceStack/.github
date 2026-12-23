@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://foyu.ai"><img src="assets/org-banner.png" alt="FOYU: the agentic commerce stack powering the agentic economy. Bridge, Trust, Magister, Pay and Foundry" width="100%"></a>
+  <a href="https://foyu.ai"><img src="assets/org-banner.png" alt="FOYU: Agentic Commerce Stack Powering the Agentic Economy" width="100%"></a>
 </p>
 
 <p align="center">
