@@ -5,15 +5,15 @@
 <p align="center">
   <a href="https://foyu.ai"><b>foyu.ai</b></a> ·
   <a href="https://foyu.ai/docs"><b>Docs</b></a> ·
-  <a href="https://foyu.ai/docs/mcp"><b>MCP</b></a> ·
-  <a href="https://foyu.ai/docs/api"><b>API</b></a> ·
+  <a href="https://foyu.ai/docs/mcp/"><b>MCP</b></a> ·
+  <a href="https://foyu.ai/docs/api/"><b>API</b></a> ·
   <a href="https://foyu.ai/developers/app"><b>Developer Platform</b></a>
 </p>
 
 FOYU builds agentic commerce in which the agent works for the person who signed its limits. Shoppers, merchants, partners and developers meet on one stack, and every order is decided by deterministic code and paid through a licensed partner. 
 
 <p align="center">
-  <img src="assets/stack-overview.png" alt="The FOYU stack: four surfaces on foyu.ai; FOYU Bridge, FOYU Magister and FOYU Trust; FOYU Pay and the licensed payments partner" width="100%">
+  <img src="assets/stack-overview.png" alt="FOYU Agentic Commerce Stack: people and companies set goals and limits, their agents run in FOYU Trust, FOYU Magister decides every order, FOYU Pay instructs the licensed partner, and FOYU Foundry proposes better agents for management to approve. Dashed modules are future modules." width="100%">
 </p>
 
 ## Products
@@ -25,6 +25,7 @@ FOYU builds agentic commerce in which the agent works for the person who signed 
 | <img src="assets/foyu-pay.svg" height="36" alt=""> | **FOYU Pay** | The fintech kernel. Instructs a licensed payments partner and keeps a double-entry ledger; never holds funds |
 | <img src="assets/foyu-bridge.svg" height="36" alt=""> | **FOYU Bridge** | FOYU's reach into every assistant: one canonical commerce model, one adapter per agent protocol (MCP, A2A, UCP, ACP, AP2) |
 | <img src="assets/foyu-trust.svg" height="36" alt=""> | **FOYU Trust** | The FOYU Agent Spec and the engine that runs FOYU agents. The model does the work; the guard decides |
+| | **FOYU Foundry** | Finds work the agents cannot do yet, and designs, builds and tests a new agent. A person says yes at three gates. Built, not switched on |
 
 ## Build on FOYU
 
